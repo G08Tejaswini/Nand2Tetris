@@ -28,11 +28,13 @@ The end result? A working computer that can run Tetris — all built from scratc
 | 05 | Computer Architecture | CPU, Memory, Computer chips | ✅ |
 | 06 | Assembler | Hack Assembler written in Python | ✅ |
 | 07 | VM Translator (Part I) | Stack arithmetic translator | ✅ |
-| 08 | VM Translator (Part II) | Program flow & function calls	 | 🚧 |
+| 08 | VM Translator (Part II) | Program flow & function calls	 | ⬜ |
 | 09|  High-Level Language | Write a game in Jack (Tetris!) | ⬜ |
 | 10 | Compiler I | Jack compiler — syntax analysis | ⬜ |
 | 11 | Compiler II | Jack compiler — code generation | ⬜ |
 | 12 | Operating System | OS + run Tetris on YOUR computer | ⬜ |
+
+Projects 08 onwards are not started yet. The repo currently has folders 01-07 only.
 
 
 ---
